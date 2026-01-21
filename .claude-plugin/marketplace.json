@@ -1,0 +1,22 @@
+{
+  "name": "aistudio-skills",
+  "owner": {
+    "name": "AIStudio",
+    "email": "contact@aistudio.com"
+  },
+  "metadata": {
+    "description": "Skills shared by AIStudio for improving daily work efficiency",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "description": "SEO optimization and marketing skills",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/aistudio-seo-specialist"
+      ]
+    }
+  ]
+}
