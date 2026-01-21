@@ -14,7 +14,7 @@ Skills shared by AIStudio for improving daily work efficiency with Claude Code.
 ### Quick Install (Recommended)
 
 ```bash
-npx skills add <your-github-username>/aistudio-skills
+npx skills add CarlJi/aistudio-skills
 ```
 
 ### Register as Plugin Marketplace
@@ -22,7 +22,7 @@ npx skills add <your-github-username>/aistudio-skills
 Run the following command in Claude Code:
 
 ```bash
-/plugin marketplace add <your-github-username>/aistudio-skills
+/plugin marketplace add CarlJi/aistudio-skills
 ```
 
 ### Install Skills
@@ -45,7 +45,7 @@ Run the following command in Claude Code:
 
 Simply tell Claude Code:
 
-> Please install Skills from github.com/<your-github-username>/aistudio-skills
+> Please install Skills from github.com/CarlJi/aistudio-skills
 
 ## Available Plugins
 
