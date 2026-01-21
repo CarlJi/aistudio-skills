@@ -14,7 +14,7 @@ AIStudio 分享的 Claude Code 技能，提升日常工作效率。
 ### 快速安装（推荐）
 
 ```bash
-npx skills add <your-github-username>/aistudio-skills
+npx skills add CarlJi/aistudio-skills
 ```
 
 ### 注册为插件市场
@@ -22,7 +22,7 @@ npx skills add <your-github-username>/aistudio-skills
 在 Claude Code 中运行以下命令：
 
 ```bash
-/plugin marketplace add <your-github-username>/aistudio-skills
+/plugin marketplace add CarlJi/aistudio-skills
 ```
 
 ### 安装技能
@@ -45,7 +45,7 @@ npx skills add <your-github-username>/aistudio-skills
 
 直接告诉 Claude Code：
 
-> 请从 github.com/<your-github-username>/aistudio-skills 安装技能
+> 请从 github.com/CarlJi/aistudio-skills 安装技能
 
 ## 可用插件
 
